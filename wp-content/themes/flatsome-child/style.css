@@ -1,0 +1,164 @@
+/*
+Theme Name: Flatsome Child Theme
+Theme URI: http://flatsome.uxthemes.com/
+Description: This is a child theme for Flatsome
+Author: UX Themes
+Author URI: http: //www.uxthemes.com/
+Template: flatsome
+Version: 2.5
+*/
+@import url(https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,700,300italic);
+/*************** ADD CUSTOM CSS HERE.   ***************/
+#masthead #logo { position: relative;z-index: 200;}
+#masthead #logo a {display: block;position: absolute;z-index: 5;background: #fff;border: 1px solid #ccc;top: 0;height: 3.85em;border-radius: 0 0 10em;overflow: hidden;}
+#logo a img {max-height: 4em!important; margin-top: -15px;}
+.wide-nav {background:url("/wp-content/uploads/2016/02/nav-bg.jpg") repeat-x center top;}
+.ubermenu-responsive-default.ubermenu { border-right: 0; border-left:0;}
+#masthead.stuck.move_down #logo a {height: 3.5em; max-width: 90%;}
+#masthead.stuck.move_down #logo a img {max-height: 130px !important; }
+/*--slider-02576B--*/
+.ux_banner .inner.right { right: 0;}
+#bottom-slider-box h4 { text-transform: uppercase!important; font-family:'Open Sans', Arial, Helvetica, sans-serif!important; font-weight: 700!important; color: #000;}
+.fture{text-align:center;}
+.fture h3{font-family:'Open Sans', Arial, Helvetica, sans-serif!important; text-transform:uppercase; padding-bottom:2%; }
+.fture h6{font-family:'Open Sans', Arial, Helvetica, sans-serif!important; text-transform:uppercase; padding:0 0 2% 0;}
+.fture h2{font-weight:200; text-transform:uppercase; font-size:300%; padding: 5% 0 0 0;}
+.fture p{line-height: 1.4; padding: 8% 6% 1% 6%; font-size: 90%;}
+.footer-2 p{color:#047790;}
+.footer-2 p strong{text-transform:uppercase; color:#047790}
+.footer-2 .widget-title {text-transform: uppercase;font-size: 195%;font-weight: 200;color: #047790 !important;}
+.footer-2 .widget_nav_menu ul li a {color: #047790;}
+.footer-2 .widget_nav_menu ul li.current-menu-item a { border-right: none;color: #fff !important;}
+.footer-2 .widget .tx-div {background-color: #012831;}
+.secondcon h2{text-transform:uppercase; font-weight:200; color:#000;}
+.secondcon h3, .secondcon p{color:#000; text-align:left;}
+.secondcon h3{font-weight:400; text-transform:uppercase;}
+.secondcon p{font-weight:700; }
+.track h2{text-transform:uppercase; font-weight:200; color:#000; font-size:250%; text-align:center;}
+.track h6{font-family:'Open Sans', Arial, Helvetica, sans-serif!important; text-transform:uppercase; padding:0 0 2% 0; text-align:center;}
+
+/*H-PAGE CONTENT SYLES */
+#bottom-slider-box {text-transform: none; font-size: 2em; font-weight: 400;margin-top: -1em;}
+#bottom-slider-box h4 {text-transform: none;font-size: 1em; font-weight: 400; margin-bottom: -2em;background:none;}
+#bottom-slider-box {text-transform: none; font-size: 2em; font-weight: 400;}
+.p-bsb {display: inline;margin-right: 4%;margin-left: 8%;font-size: 0.6em !important;margin-top:-0.5em;}
+#arr-bot {position: relative;display: inline-block;z-index:10;height: 2.2em;width: 2.2em;background: url("/wp-content/uploads/2016/02/arr-sld.png")no-repeat center; background-size: 100% auto;margin-top: 0.8em;cursor:pointer;}
+#block-first-home-content-block {margin-bottom:5em;}
+.fcb-a h4,#block-tracking-home-block h4 {font-size: 2.3em;text-transform: none;font-weight: 400;color: rgb(159, 159, 159);}
+.fcb-a h4{ padding-top: 40px;}
+.fcb-a p{font-size: 1.3em;font-weight: 200;}
+.fcb-b .featured-box h4 {font-size: 120% !important;text-transform: none;color:#95969a}
+.fcb-b .featured-box {text-align: left;color:#95969a;border:1px solid #95969a;padding:5px;border-radius:3px;min-height: 20.5em!important;}
+.overlay { position: absolute;background: rgba(0,0,0,.5);border: 4px solid white;top: 0;left: 0;width: 100%;height: 100%;opacity: 0;-webkit-transition: all 0.3s ease-in-out;-moz-transition: all 0.3s ease-in-out;-o-transition: all 0.3s ease-in-out;-ms-transition: all 0.3s ease-in-out;transition: all 0.3s ease-in-out;}
+.text-center { text-align: center;}
+.overlay:hover {opacity:1;cursor:pointer;}
+.overlay.text-center img {position: absolute !important; display: block; top: 43%;left: 38%;cursor:pointer;}
+.tyc{background-color: #449d44;color: #fff;text-decoration: none;cursor: pointer;display: inline;padding: .2em .6em .3em;font-size: 75%;font-weight: bold;line-height: 1;text-align: center; white-space: nowrap;vertical-align: baseline;border-radius: .25em;}
+.text-info {color: #31708f;}
+
+.featured-box h4 {font-size: 100%;margin-bottom: 5px; text-transform: uppercase; background: #02576B; color: #fff; padding: 10px; text-align: center; font-weight: 200;}
+
+#second-content-box .large-4 {width:37%}
+#second-content-box .large-8 {width:62.5%}
+#second-content-box .large-4 .column-inner {width: 100%;}
+#advantage-img {width: 100%;margin-top:2.5em;}
+#second-content-box h3 {font-size:2.4em;font-weight:400;}
+.l-part,.r-part{display:-nline-block;width:50%;position:relative;float:left;}
+.r-part{padding-left:15px}
+.f-box {width:100%;min-height:12em;padding-right:10px}
+.f-box img{display: inline-block;width: 20%;position: relative;float: left;}
+.fb-title{display: inline-block;position: relative;float: left; width: 78%;min-height: 1em;font-size:1.5em;padding-left:10px;padding-top:12px}
+#second-content-box section.ux-section.dark {padding: 40px 0px 0px!important;}
+#block-tracking-home-block p {font-size: 1.1em;line-height: 1.2em;color: rgb(159, 159, 159);}
+#gfr a,#sfr a,#afr a,#cust a{display:block;width:100%;height:100%;}
+ 
+/* First Home Content Block style  */
+.fhcb .small-12.large-2.columns.animated.fadeInLeft.start-anim {width: 20%;}
+#menu-item-443 .small-12.large-2.columns.animated.fadeInLeft.start-anim .column-inner p {min-height: 8.6em;}
+.service2 .small-12.large-2.columns { width: 20%;min-width:210px;float: left;}
+.service2 .featured-box h4 {min-height: 4em;}
+.service2 .s-fbp {font-size: 0.87em !important;letter-spacing: -0.03em; min-height: 10em;}
+#mul {list-style: none;}
+#mul li {display: inline-block; width: 100%;}
+#mul li .foottext { display: block;text-align: left; margin-left: 5px; float: left;}
+#mul li .footico {float:left;}
+section.projects { margin-top: -35px;}
+section.projects h4 { font-size: 100%; margin-bottom: 5px; text-transform: uppercase; background: #02576B; color: #fff; padding: 10px;text-align: center; font-weight: 200;}
+#huge_it_gallery_container_moving_2 {margin-left:12px;}
+.notitle {margin-top: -70px;}
+.notitle h4 { background: none;}
+#block-bottom-slider-box .featured-box h4{background:none;}
+
+section.service2 .featured-box a {display: block; padding: 5px; width: 60%; border: 1px solid rgb(2, 87, 107) !important; margin: auto;}
+.type-page h1.entry-title, .search-results .text-center h1.entry-title {font-weight: 200;font-size: 250%;line-height: 1em;padding-top: 0.5em; color:#000;}
+.side_card { display: block;width: 45%;margin-bottom: -25px;margin-right: 1%;float:left;min-width: 105px;}
+.undrline {text-align: left;font-family: 'Open Sans', Arial, Helvetica, sans-serif !important;padding-top: 5%;border-bottom: 1px solid #ccc;padding-bottom: 2%; margin-bottom: 8%;color: #0097ce;}
+.side_card h3 { font-size: 1em; text-align: center; font-weight: 200; text-transform: uppercase;}
+h4 {font-size: 1.125em; font-weight:200; font-size:150%;}
+.schb h4{display:none;}
+
+.emailme {display: block;border: 1px solid rgb(2, 87, 107);padding: 1%;width: 100px;}
+.emailme:hover {background: rgb(2, 87, 107);color: #fff;}
+#ubermenu-nav-main-2-primary li#menu-item-16 {margin-left: 15%;}
+#w4pl-list-733 li a {color: rgb(3, 119, 144);font-size: 90%;}
+#w4pl-list-733 li a:hover {color:#fff;}
+
+/* MEDIA QUERIES  */
+
+@media only screen and (max-width:770px){
+ #masthead #logo a {height: 2.47em !important;width:170px!important}
+ #logo a img {max-height: 2.5em !important;margin-top: -10px!important;}
+ #masthead.stuck.move_down #logo a {height: 2.2em !important;}
+ #masthead.stuck.move_down #logo a img {max-height: 70px !important;
+ margin-top: 0px !important; 
+  } 
+ .ux-section .ux-section-content { z-index: 10; position: relative; padding-left: 15px; padding-right: 15px;} 
+.mfp-content .fhcb .small-12.large-2.columns.animated.fadeInLeft.start-anim {width: 80%;float:left;margin:auto;}
+}
+ 
+ @media only screen and (max-width:480px){
+.fhcb .small-12.large-2.columns.animated.fadeInLeft.start-anim {width: 48%;float:left;}
+   .fture p {min-height:11em !important;}
+     .schb  .ux_banner.light.has-parallax {height:680px!important;} 
+ h2.undrline {font-size:1.5em!important;}
+section.contact iframe  { height: 300px!important;}
+}
+
+
+@media only screen and (min-width:480px) and (max-width:770px){
+ 
+.schb  .ux_banner.light.has-parallax {height:700px;} 
+  footer .large-3 {width:48%!important; float:left!important;min-height:350px;} 
+  h2.undrline {font-size:1.5em!important;}
+}
+@media only screen and (min-width:480px) and (max-width:980px){  
+ .fture h3 {min-height:3em !important;}
+.fture p {min-height:16.3em !important;} 
+}
+
+@media only screen and (min-width:640px) and (max-width:1024px){
+  .schb  .ux_banner.light.has-parallax {height:640px!important;} 
+  .schb  .large-3 { position: relative; width: 48%;}}
+
+ @media only screen and (max-width:960px){
+	.ubermenu-skin-vanilla-bar.ubermenu-responsive-toggle {
+    background: #f9f9f9;
+    color: #000000!important;
+    font-size: 1.5em!important;
+    text-transform: none;
+    font-weight: 600!important;
+}
+.ubermenu-main .ubermenu-nav .ubermenu-item.ubermenu-item-level-0 > .ubermenu-target {
+    font-weight: bold!important;
+}
+.ubermenu-skin-vanilla-bar .ubermenu-item-level-0 > .ubermenu-target{color:#111000!important; }
+ }
+
+@media only screen and (min-width:960px) and (max-width:1024px){
+#masthead #logo a {max-width: 220px!important;}}
+  
+@media only screen and (max-width: 48em) {
+/*************** ADD MOBILE ONLY CSS HERE  ***************/
+
+
+}

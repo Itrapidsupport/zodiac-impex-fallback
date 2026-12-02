@@ -1,0 +1,30 @@
+/	Home	capture
+/services/	Services	capture
+/about/	About	capture
+/contact-us/	Contact Us	capture
+/domestic-trucking-movement/	Domestic Trucking Movement	xml+template
+/ocean-freight-services/	Ocean Freight Services	xml+template
+/air-freight-services/	Air Freight Services	xml+template
+/customs-services/	Customs Services	xml+template
+/payments/	Payments	capture
+/recent-projects/	Recent Projects	xml+template
+/cross-trade/	Cross-Trade	xml+template
+/china/	China	xml+template
+/malaysia/	Malaysia	xml+template
+/thailand/	Thailand	xml+template
+/vietnam/	Vietnam	xml+template
+/india/	India	xml+template
+/taiwan/	Taiwan	xml+template
+/indonesia/	Indonesia	xml+template
+/singapore/	Singapore	xml+template
+/korea/	Korea	xml+template
+/careers/	CAREERS	capture
+/countries/	Countries	capture
+/south-america/	South America	xml+template
+/costa-rica/	Costa Rica	xml+template
+/mexico/	Mexico	xml+template
+/2016/04/19/ocean-import-coordinator-3-months-contract/	Ocean Import Coordinator (3 Months Contract)	xml+template
+/2016/04/19/canadian-pacific-terminates-efforts-to-merge-with-norfolk-southern-2/	Canadian Pacific terminates efforts to merge with Norfolk Southern	xml+template
+/2016/04/19/types-of-container-cargo/	Types of Container Cargo	capture
+/2016/04/19/freelance-sales-coordinator/	Freelance Sales Coordinator	xml+template
+/2016/07/06/sli-download/	SLI Download	xml+template
